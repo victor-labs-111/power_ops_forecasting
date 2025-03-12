@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# BDG2 stays outside the repo (symlink)
+data/bdg2
