@@ -1,0 +1,32 @@
+{
+  "salt": "dayahead-ops/site-split/v1",
+  "rule": "sites ordered by sha256(salt:site); first 3 reserved, next 3 test, next 3 val, rest train",
+  "n_sites": 19,
+  "reserved_project12": [
+    "Cockatoo",
+    "Crow",
+    "Peacock"
+  ],
+  "test": [
+    "Lamb",
+    "Mouse",
+    "Swan"
+  ],
+  "val": [
+    "Bear",
+    "Fox",
+    "Shrew"
+  ],
+  "train": [
+    "Bobcat",
+    "Bull",
+    "Eagle",
+    "Gator",
+    "Hog",
+    "Moose",
+    "Panther",
+    "Rat",
+    "Robin",
+    "Wolf"
+  ]
+}
