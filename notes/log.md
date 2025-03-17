@@ -1,0 +1,7 @@
+# log
+
+**2025-03-12** BDG2 v1.0 from Zenodo, md5 matches. before opening any meter data: `reserve_sites.py` fixes the site split from the site names only (salted hash). reserved for project 12: Cockatoo, Crow, Peacock. test Lamb, Mouse, Swan; val Bear, Fox, Shrew.
+
+**2025-03-14** meter files: 17,544 hours, no DST gap or repeat -> fixed clock. kWh, ~100 kWh/m2/yr median. some meters are all zeros in the *cleaned* file.
+
+**2025-03-15** weather repeats 01:00 on the autumn change -> wall clock with DST. spring-forward hour in the meter files: missing at some sites, copied from the previous hour at others, normal at others. offsets can't be rebuilt -> fixed-clock limitation.

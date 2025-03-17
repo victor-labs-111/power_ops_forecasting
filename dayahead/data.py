@@ -1,5 +1,6 @@
 """Reading BDG2 without ever touching the reserved sites, and the hourly
 grid helpers."""
+import numpy as np
 import pandas as pd
 
 from . import config as C
@@ -46,3 +47,19 @@ def read_weather(sites):
 def read_metadata():
     m = pd.read_csv(C.BDG2 / "data/metadata/metadata.csv")
     return m[~m.site_id.isin(C.reserved_sites())]
+
+
+def load_archive():
+    tel = pd.read_parquet(C.ARCHIVE / "telemetry.parquet")
+    wx = pd.read_parquet(C.ARCHIVE / "weather.parquet")
+    meters = pd.read_csv(C.MANIFESTS / "meters.csv")
+    return tel, wx, meters
+
+
+def dense(tel, meters, value="kwh"):
+    """(n_meters, N_HOURS) float32 array, NaN where there is no reading."""
+    pos = {m: i for i, m in enumerate(meters)}
+    out = np.full((len(meters), C.N_HOURS), np.nan, np.float32)
+    t = tel[tel.meter_id.isin(pos)]
+    out[t.meter_id.map(pos).values, t.hour.values] = t[value].values
+    return out

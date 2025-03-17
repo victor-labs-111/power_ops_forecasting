@@ -1,0 +1,483 @@
+{
+  "meter_rows": 17544,
+  "expected_hours": 17544,
+  "meter_grid_complete": true,
+  "meter_duplicate_hours": 0,
+  "per_site": {
+    "Bear": {
+      "timezone": "US/Pacific",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.036,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.036,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 4,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Bobcat": {
+      "timezone": "US/Mountain",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.254,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.254,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 21,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Bull": {
+      "timezone": "US/Central",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.002,
+          "equal_to_previous": 0.252
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.002,
+          "equal_to_previous": 0.236
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 17,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Eagle": {
+      "timezone": "US/Eastern",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.038,
+          "missing_typical": 0.022,
+          "equal_to_previous": 0.123
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.009,
+          "missing_typical": 0.022,
+          "equal_to_previous": 0.123
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 10,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Fox": {
+      "timezone": "US/Mountain",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.007,
+          "missing_typical": 0.008,
+          "equal_to_previous": 0.029
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.007,
+          "missing_typical": 0.008,
+          "equal_to_previous": 0.022
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 3,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Gator": {
+      "timezone": "US/Eastern",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.091,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.091,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 2,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Hog": {
+      "timezone": "US/Central",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.001,
+          "equal_to_previous": 0.079
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.001,
+          "equal_to_previous": 0.066
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 4,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Lamb": {
+      "timezone": "Europe/London",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-27 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.003,
+          "equal_to_previous": 0.041
+        },
+        {
+          "hour": "2017-03-26 01:00:00",
+          "missing": 0.007,
+          "missing_typical": 0.003,
+          "equal_to_previous": 0.993
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ],
+      "weather_missing_hours_n": 46,
+      "weather_missing_spring_hours": [
+        "2016-03-27 01:00",
+        "2017-03-26 01:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ]
+    },
+    "Moose": {
+      "timezone": "US/Eastern",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.044,
+          "equal_to_previous": 0.231
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.077,
+          "missing_typical": 0.044,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 686,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Mouse": {
+      "timezone": "Europe/London",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-27 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.002,
+          "equal_to_previous": 0.286
+        },
+        {
+          "hour": "2017-03-26 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.002,
+          "equal_to_previous": 0.286
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ],
+      "weather_missing_hours_n": 30,
+      "weather_missing_spring_hours": [
+        "2016-03-27 01:00",
+        "2017-03-26 01:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ]
+    },
+    "Panther": {
+      "timezone": "US/Eastern",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.019,
+          "missing_typical": 0.009,
+          "equal_to_previous": 0.962
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.009,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 2,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Rat": {
+      "timezone": "US/Eastern",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 0.987,
+          "missing_typical": 0.076,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 0.997,
+          "missing_typical": 0.076,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 7,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
+    "Robin": {
+      "timezone": "Europe/London",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-27 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.01,
+          "equal_to_previous": 0.558
+        },
+        {
+          "hour": "2017-03-26 01:00:00",
+          "missing": 0.019,
+          "missing_typical": 0.01,
+          "equal_to_previous": 0.019
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ],
+      "weather_missing_hours_n": 30,
+      "weather_missing_spring_hours": [
+        "2016-03-27 01:00",
+        "2017-03-26 01:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ]
+    },
+    "Shrew": {
+      "timezone": "Europe/London",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-27 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.0,
+          "equal_to_previous": 0.222
+        },
+        {
+          "hour": "2017-03-26 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.0,
+          "equal_to_previous": 0.889
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ],
+      "weather_missing_hours_n": 30,
+      "weather_missing_spring_hours": [
+        "2016-03-27 01:00",
+        "2017-03-26 01:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ]
+    },
+    "Wolf": {
+      "timezone": "Europe/Dublin",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-27 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.001,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-26 01:00:00",
+          "missing": 0.0,
+          "missing_typical": 0.001,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ],
+      "weather_missing_hours_n": 41,
+      "weather_missing_spring_hours": [
+        "2016-03-27 01:00",
+        "2017-03-26 01:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-10-30 01:00",
+        "2017-10-29 01:00"
+      ]
+    }
+  },
+  "units": "kWh per hour (BDG2 data paper: energy summed over the hour)",
+  "selected": {
+    "meters": 268,
+    "sites": 15,
+    "by_split": {
+      "test": {
+        "meters": 27,
+        "sites": 2
+      },
+      "train": {
+        "meters": 192,
+        "sites": 10
+      },
+      "val": {
+        "meters": 49,
+        "sites": 3
+      }
+    }
+  },
+  "gaps": {
+    "missing_share": 0.0216,
+    "longest_gap_hours_median": 12,
+    "longest_gap_hours_max": 2564
+  },
+  "annual_kwh_per_m2_median": 103.7
+}
