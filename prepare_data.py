@@ -30,7 +30,11 @@ def pick_meters(clean, split):
     for site, role in sorted(site_role.items()):
         cands = sorted((c for c in clean.columns[1:] if site_of(c) == site),
                        key=lambda m: hashlib.sha256(f"{SALT}:{m}".encode()).hexdigest())
-        ok = [m for m in cands if cov[2016][m] >= C.MIN_COVERAGE and cov[2017][m] >= C.MIN_COVERAGE]
+        # coverage is required in the years the split is used: training sites
+        # are fitted on 2016 and scored in 2017, val/test sites only appear in
+        # 2017 (Swan has no 2016 readings at all)
+        years_needed = (2016, 2017) if role == "train" else (2017,)
+        ok = [m for m in cands if all(cov[y][m] >= C.MIN_COVERAGE for y in years_needed)]
         for m in ok[:C.METERS_PER_SITE]:
             rows.append({"meter_id": m, "site_id": site, "split": role,
                          "coverage_2016": round(float(cov[2016][m]), 4), "coverage_2017": round(float(cov[2017][m]), 4)})

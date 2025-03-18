@@ -22,7 +22,7 @@ TELEMETRY_DELAY_H = 2
 # observed weather for hour t is available at t+1h
 WEATHER_DELAY_H = 1
 
-# meters per site (picked by hash, must have >= MIN_COVERAGE non-missing per year)
+# meters per site (picked by hash, >= MIN_COVERAGE non-missing in each year the split uses)
 METERS_PER_SITE = 20
 MIN_COVERAGE = 0.7
 

@@ -424,6 +424,36 @@
         "2017-10-29 01:00"
       ]
     },
+    "Swan": {
+      "timezone": "US/Pacific",
+      "meters_spring_forward_hour": [
+        {
+          "hour": "2016-03-13 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.501,
+          "equal_to_previous": 0.0
+        },
+        {
+          "hour": "2017-03-12 02:00:00",
+          "missing": 1.0,
+          "missing_typical": 0.501,
+          "equal_to_previous": 0.0
+        }
+      ],
+      "weather_repeated_hours": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ],
+      "weather_missing_hours_n": 11,
+      "weather_missing_spring_hours": [
+        "2016-03-13 02:00",
+        "2017-03-12 02:00"
+      ],
+      "weather_repeated_on_autumn_change": [
+        "2016-11-06 01:00",
+        "2017-11-05 01:00"
+      ]
+    },
     "Wolf": {
       "timezone": "Europe/Dublin",
       "meters_spring_forward_hour": [
@@ -457,12 +487,12 @@
   },
   "units": "kWh per hour (BDG2 data paper: energy summed over the hour)",
   "selected": {
-    "meters": 268,
-    "sites": 15,
+    "meters": 287,
+    "sites": 16,
     "by_split": {
       "test": {
-        "meters": 27,
-        "sites": 2
+        "meters": 46,
+        "sites": 3
       },
       "train": {
         "meters": 192,
@@ -475,9 +505,9 @@
     }
   },
   "gaps": {
-    "missing_share": 0.0216,
-    "longest_gap_hours_median": 12,
-    "longest_gap_hours_max": 2564
+    "missing_share": 0.055,
+    "longest_gap_hours_median": 14,
+    "longest_gap_hours_max": 8785
   },
-  "annual_kwh_per_m2_median": 103.7
+  "annual_kwh_per_m2_median": 103.4
 }
