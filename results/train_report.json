@@ -1,0 +1,27 @@
+{
+  "rows_fit": 1513903,
+  "rows_early_stopping": 790671,
+  "best_iteration": 1,
+  "seconds": 9,
+  "train_sites_val_period_nmae": {
+    "model": 0.21551292671458716,
+    "baseline": 0.11427859766227298
+  },
+  "feature_importance_gain": {
+    "lag_d6": 434444.5,
+    "lag_d0": 115802.8,
+    "mean7": 61242.3,
+    "dow": 26611.3,
+    "lag_d13": 25059.8,
+    "last_obs": 11479.0,
+    "lag_d1": 9098.2,
+    "mean_last24": 9047.8,
+    "temp_mean24": 1186.1,
+    "hour": 0.0,
+    "weekend": 0.0,
+    "month": 0.0,
+    "cov7": 0.0,
+    "temp_last": 0.0,
+    "temp_d1_same_hour": 0.0
+  }
+}

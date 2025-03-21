@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BDG2 = Path(os.environ.get("BDG2_DIR", ROOT / "data" / "bdg2"))
 ARCHIVE = ROOT / "archive"        # feed archives built by prepare_data.py (git-ignored)
+MODELS = ROOT / "models"
 RESULTS = ROOT / "results"
 MANIFESTS = ROOT / "manifests"
 
@@ -25,6 +26,15 @@ WEATHER_DELAY_H = 1
 # meters per site (picked by hash, >= MIN_COVERAGE non-missing in each year the split uses)
 METERS_PER_SITE = 20
 MIN_COVERAGE = 0.7
+PERIODS = {  # issue dates (inclusive); targets are the following day
+    "train": ("2016-01-28", "2016-12-30"),
+    "val": ("2016-12-31", "2017-06-29"),
+    "test": ("2017-06-30", "2017-12-30"),
+}
+
+# fallback: model needs >= this share of the last 7 days and a 28-day scale
+MIN_RECENT_COVERAGE = 0.5
+
 
 def site_split():
     with open(MANIFESTS / "site_split.json") as f:

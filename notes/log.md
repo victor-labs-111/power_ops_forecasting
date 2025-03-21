@@ -7,3 +7,5 @@
 **2025-03-15** weather repeats 01:00 on the autumn change -> wall clock with DST. spring-forward hour in the meter files: missing at some sites, copied from the previous hour at others, normal at others. offsets can't be rebuilt -> fixed-clock limitation.
 
 **2025-03-18** meter pick required 70% coverage in 2016 and 2017 -> Swan (test) lost all 19 meters: it has no 2016 data but a complete 2017. val/test sites only need 2017. 287 meters now.
+
+**2025-03-21** first model: early stopping at iteration 1, nMAE 0.216 vs baseline 0.114. cause: 28-day mean of 0 for some meters -> infinite scaled targets.
