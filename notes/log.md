@@ -9,3 +9,5 @@
 **2025-03-18** meter pick required 70% coverage in 2016 and 2017 -> Swan (test) lost all 19 meters: it has no 2016 data but a complete 2017. val/test sites only need 2017. 287 meters now.
 
 **2025-03-21** first model: early stopping at iteration 1, nMAE 0.216 vs baseline 0.114. cause: 28-day mean of 0 for some meters -> infinite scaled targets.
+
+**2025-03-22** model only when the 28-day mean is > 0: best iteration 103, nMAE 0.083 vs 0.114 (training sites, 2017 H1).

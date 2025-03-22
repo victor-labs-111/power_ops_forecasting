@@ -11,8 +11,11 @@ PARAMS = {"objective": "l1", "learning_rate": 0.05, "num_leaves": 63, "min_data_
 
 
 def eligible(f):
-    """(n, M) mask: the model may be used (recent data good enough)."""
-    return ~np.isnan(f["scale"]) & (f["cov7"] >= C.MIN_RECENT_COVERAGE)
+    """(n, M) mask: the model may be used (recent data good enough and a
+    positive 28-day scale - a meter reading 0 for four weeks would give
+    infinite scaled targets)."""
+    with np.errstate(invalid="ignore"):
+        return (f["scale"] > 0) & (f["cov7"] >= C.MIN_RECENT_COVERAGE)
 
 
 def rows(f, need_target=True):

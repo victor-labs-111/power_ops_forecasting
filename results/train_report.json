@@ -1,27 +1,27 @@
 {
-  "rows_fit": 1513903,
-  "rows_early_stopping": 790671,
-  "best_iteration": 1,
-  "seconds": 9,
+  "rows_fit": 1441868,
+  "rows_early_stopping": 772492,
+  "best_iteration": 103,
+  "seconds": 18,
   "train_sites_val_period_nmae": {
-    "model": 0.21551292671458716,
-    "baseline": 0.11427859766227298
+    "model": 0.08339956142865278,
+    "baseline": 0.11423581389533317
   },
   "feature_importance_gain": {
-    "lag_d6": 434444.5,
-    "lag_d0": 115802.8,
-    "mean7": 61242.3,
-    "dow": 26611.3,
-    "lag_d13": 25059.8,
-    "last_obs": 11479.0,
-    "lag_d1": 9098.2,
-    "mean_last24": 9047.8,
-    "temp_mean24": 1186.1,
-    "hour": 0.0,
-    "weekend": 0.0,
-    "month": 0.0,
-    "cov7": 0.0,
-    "temp_last": 0.0,
-    "temp_d1_same_hour": 0.0
+    "lag_d6": 7890972.8,
+    "mean7": 2627376.0,
+    "lag_d0": 2520738.0,
+    "lag_d13": 887257.8,
+    "last_obs": 676327.5,
+    "lag_d1": 636898.5,
+    "dow": 590011.5,
+    "mean_last24": 408598.2,
+    "temp_last": 97484.4,
+    "hour": 67070.9,
+    "temp_mean24": 56570.7,
+    "weekend": 53216.9,
+    "month": 37338.4,
+    "cov7": 4955.7,
+    "temp_d1_same_hour": 4204.3
   }
 }
