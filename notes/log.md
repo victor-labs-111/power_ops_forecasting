@@ -11,3 +11,5 @@
 **2025-03-21** first model: early stopping at iteration 1, nMAE 0.216 vs baseline 0.114. cause: 28-day mean of 0 for some meters -> infinite scaled targets.
 
 **2025-03-22** model only when the 28-day mean is > 0: best iteration 103, nMAE 0.083 vs 0.114 (training sites, 2017 H1).
+
+**2025-03-27** val replay + tuning: model and baseline look the same (~0.45 nMAE) and Shrew is at 0.87 - too bad to be true.

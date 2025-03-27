@@ -1,0 +1,181 @@
+{"run_id": "2016-12-31/live/8778", "target_date": "2017-01-01", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-01/live/8802", "target_date": "2017-01-02", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-02/live/8826", "target_date": "2017-01-03", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-03/live/8850", "target_date": "2017-01-04", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-04/live/8874", "target_date": "2017-01-05", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-05/live/8898", "target_date": "2017-01-06", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-06/live/8922", "target_date": "2017-01-07", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-07/live/8946", "target_date": "2017-01-08", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-08/live/8970", "target_date": "2017-01-09", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-09/live/8994", "target_date": "2017-01-10", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-10/live/9018", "target_date": "2017-01-11", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-11/live/9042", "target_date": "2017-01-12", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-12/live/9066", "target_date": "2017-01-13", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-13/live/9090", "target_date": "2017-01-14", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-14/live/9114", "target_date": "2017-01-15", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-15/live/9138", "target_date": "2017-01-16", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-16/live/9162", "target_date": "2017-01-17", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-17/live/9186", "target_date": "2017-01-18", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-18/live/9210", "target_date": "2017-01-19", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-19/live/9234", "target_date": "2017-01-20", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-20/live/9258", "target_date": "2017-01-21", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-21/live/9282", "target_date": "2017-01-22", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-22/live/9306", "target_date": "2017-01-23", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-23/live/9330", "target_date": "2017-01-24", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Benita"}], "gate": {}}
+{"run_id": "2017-01-24/live/9354", "target_date": "2017-01-25", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-25/live/9378", "target_date": "2017-01-26", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-26/live/9402", "target_date": "2017-01-27", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-27/live/9426", "target_date": "2017-01-28", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-28/live/9450", "target_date": "2017-01-29", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-29/live/9474", "target_date": "2017-01-30", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-30/live/9498", "target_date": "2017-01-31", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-01-31/live/9522", "target_date": "2017-02-01", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-01/live/9546", "target_date": "2017-02-02", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-02/live/9570", "target_date": "2017-02-03", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-03/live/9594", "target_date": "2017-02-04", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-04/live/9618", "target_date": "2017-02-05", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-05/live/9642", "target_date": "2017-02-06", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-06/live/9666", "target_date": "2017-02-07", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-07/live/9690", "target_date": "2017-02-08", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-08/live/9714", "target_date": "2017-02-09", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-09/live/9738", "target_date": "2017-02-10", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Derek"}], "gate": {}}
+{"run_id": "2017-02-10/live/9762", "target_date": "2017-02-11", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Derek"}], "gate": {}}
+{"run_id": "2017-02-11/live/9786", "target_date": "2017-02-12", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Derek"}], "gate": {}}
+{"run_id": "2017-02-12/live/9810", "target_date": "2017-02-13", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [{"type": "meter_feed_missing_today", "meter": "Bear_education_Derek"}], "gate": {}}
+{"run_id": "2017-02-13/live/9834", "target_date": "2017-02-14", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-14/live/9858", "target_date": "2017-02-15", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-15/live/9882", "target_date": "2017-02-16", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-16/live/9906", "target_date": "2017-02-17", "counts": {"success": 48, "fallback": 1, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-17/live/9930", "target_date": "2017-02-18", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-18/live/9954", "target_date": "2017-02-19", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-19/live/9978", "target_date": "2017-02-20", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-20/live/10002", "target_date": "2017-02-21", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-21/live/10026", "target_date": "2017-02-22", "counts": {"success": 49, "fallback": 0, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-22/live/10050", "target_date": "2017-02-23", "counts": {"success": 47, "fallback": 2, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-23/live/10074", "target_date": "2017-02-24", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-24/live/10098", "target_date": "2017-02-25", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-25/live/10122", "target_date": "2017-02-26", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-26/live/10146", "target_date": "2017-02-27", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-27/live/10170", "target_date": "2017-02-28", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-02-28/live/10194", "target_date": "2017-03-01", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-01/live/10218", "target_date": "2017-03-02", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-02/live/10242", "target_date": "2017-03-03", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-03/live/10266", "target_date": "2017-03-04", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-04/live/10290", "target_date": "2017-03-05", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-05/live/10314", "target_date": "2017-03-06", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-06/live/10338", "target_date": "2017-03-07", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-07/live/10362", "target_date": "2017-03-08", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-08/live/10386", "target_date": "2017-03-09", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-09/live/10410", "target_date": "2017-03-10", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-10/live/10434", "target_date": "2017-03-11", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-11/live/10458", "target_date": "2017-03-12", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-12/live/10482", "target_date": "2017-03-13", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-13/live/10506", "target_date": "2017-03-14", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-14/live/10530", "target_date": "2017-03-15", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-15/live/10554", "target_date": "2017-03-16", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-16/live/10578", "target_date": "2017-03-17", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-17/live/10602", "target_date": "2017-03-18", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-18/live/10626", "target_date": "2017-03-19", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-19/live/10650", "target_date": "2017-03-20", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-20/live/10674", "target_date": "2017-03-21", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-21/live/10698", "target_date": "2017-03-22", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-22/live/10722", "target_date": "2017-03-23", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-23/live/10746", "target_date": "2017-03-24", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-24/live/10770", "target_date": "2017-03-25", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-25/live/10794", "target_date": "2017-03-26", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-26/live/10818", "target_date": "2017-03-27", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-27/live/10842", "target_date": "2017-03-28", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-28/live/10866", "target_date": "2017-03-29", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-29/live/10890", "target_date": "2017-03-30", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-30/live/10914", "target_date": "2017-03-31", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-03-31/live/10938", "target_date": "2017-04-01", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-01/live/10962", "target_date": "2017-04-02", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-02/live/10986", "target_date": "2017-04-03", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-03/live/11010", "target_date": "2017-04-04", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-04/live/11034", "target_date": "2017-04-05", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-05/live/11058", "target_date": "2017-04-06", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-06/live/11082", "target_date": "2017-04-07", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-07/live/11106", "target_date": "2017-04-08", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-08/live/11130", "target_date": "2017-04-09", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-09/live/11154", "target_date": "2017-04-10", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-10/live/11178", "target_date": "2017-04-11", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-11/live/11202", "target_date": "2017-04-12", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-12/live/11226", "target_date": "2017-04-13", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-13/live/11250", "target_date": "2017-04-14", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-14/live/11274", "target_date": "2017-04-15", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-15/live/11298", "target_date": "2017-04-16", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-16/live/11322", "target_date": "2017-04-17", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-17/live/11346", "target_date": "2017-04-18", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-18/live/11370", "target_date": "2017-04-19", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-19/live/11394", "target_date": "2017-04-20", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-20/live/11418", "target_date": "2017-04-21", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-21/live/11442", "target_date": "2017-04-22", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-22/live/11466", "target_date": "2017-04-23", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-23/live/11490", "target_date": "2017-04-24", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-24/live/11514", "target_date": "2017-04-25", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-25/live/11538", "target_date": "2017-04-26", "counts": {"success": 41, "fallback": 8, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-26/live/11562", "target_date": "2017-04-27", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-27/live/11586", "target_date": "2017-04-28", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-28/live/11610", "target_date": "2017-04-29", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-29/live/11634", "target_date": "2017-04-30", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-04-30/live/11658", "target_date": "2017-05-01", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-01/live/11682", "target_date": "2017-05-02", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-02/live/11706", "target_date": "2017-05-03", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-03/live/11730", "target_date": "2017-05-04", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-04/live/11754", "target_date": "2017-05-05", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-05/live/11778", "target_date": "2017-05-06", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-06/live/11802", "target_date": "2017-05-07", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-07/live/11826", "target_date": "2017-05-08", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-08/live/11850", "target_date": "2017-05-09", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-09/live/11874", "target_date": "2017-05-10", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-10/live/11898", "target_date": "2017-05-11", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-11/live/11922", "target_date": "2017-05-12", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-12/live/11946", "target_date": "2017-05-13", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-13/live/11970", "target_date": "2017-05-14", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-14/live/11994", "target_date": "2017-05-15", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-15/live/12018", "target_date": "2017-05-16", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-16/live/12042", "target_date": "2017-05-17", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-17/live/12066", "target_date": "2017-05-18", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-18/live/12090", "target_date": "2017-05-19", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-19/live/12114", "target_date": "2017-05-20", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-20/live/12138", "target_date": "2017-05-21", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-21/live/12162", "target_date": "2017-05-22", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-22/live/12186", "target_date": "2017-05-23", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-23/live/12210", "target_date": "2017-05-24", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-24/live/12234", "target_date": "2017-05-25", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-25/live/12258", "target_date": "2017-05-26", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-26/live/12282", "target_date": "2017-05-27", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-27/live/12306", "target_date": "2017-05-28", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-28/live/12330", "target_date": "2017-05-29", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-29/live/12354", "target_date": "2017-05-30", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-30/live/12378", "target_date": "2017-05-31", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-05-31/live/12402", "target_date": "2017-06-01", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-01/live/12426", "target_date": "2017-06-02", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-02/live/12450", "target_date": "2017-06-03", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-03/live/12474", "target_date": "2017-06-04", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-04/live/12498", "target_date": "2017-06-05", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-05/live/12522", "target_date": "2017-06-06", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-06/live/12546", "target_date": "2017-06-07", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-07/live/12570", "target_date": "2017-06-08", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-08/live/12594", "target_date": "2017-06-09", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-09/live/12618", "target_date": "2017-06-10", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-10/live/12642", "target_date": "2017-06-11", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-11/live/12666", "target_date": "2017-06-12", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-12/live/12690", "target_date": "2017-06-13", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-13/live/12714", "target_date": "2017-06-14", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-14/live/12738", "target_date": "2017-06-15", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-15/live/12762", "target_date": "2017-06-16", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-16/live/12786", "target_date": "2017-06-17", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-17/live/12810", "target_date": "2017-06-18", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-18/live/12834", "target_date": "2017-06-19", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-19/live/12858", "target_date": "2017-06-20", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-20/live/12882", "target_date": "2017-06-21", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-21/live/12906", "target_date": "2017-06-22", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-22/live/12930", "target_date": "2017-06-23", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-23/live/12954", "target_date": "2017-06-24", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-24/live/12978", "target_date": "2017-06-25", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-25/live/13002", "target_date": "2017-06-26", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-26/live/13026", "target_date": "2017-06-27", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-27/live/13050", "target_date": "2017-06-28", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-28/live/13074", "target_date": "2017-06-29", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
+{"run_id": "2017-06-29/live/13098", "target_date": "2017-06-30", "counts": {"success": 40, "fallback": 9, "gated": 0, "failed": 0}, "alerts": [], "gate": {}}
