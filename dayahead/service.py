@@ -80,7 +80,7 @@ def run_issue(feeds, booster, store, issue_date, intervals, gate_cfg=None, as_of
         st = {"model": "success", "fallback": "fallback", "gated": "gated", None: "failed"}[method]
         counts[st] += 1
         status.append((issue_date, m, site_of[i], st, method, reason, int(wx_missing[i]), _f(f["scale"][0, i]), run_id))
-        cand += [(issue_date, m, h, _f(model[i, h]), _f(base[i, h])) for h in range(24)]
+        cand += [(issue_date, m, (D + 1) * 24 + h, _f(model[i, h]), _f(base[i, h])) for h in range(24)]
         if method is None:
             continue
         kind_q = "model" if method == "model" else "baseline"

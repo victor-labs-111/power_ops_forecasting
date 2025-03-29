@@ -1,8 +1,8 @@
 {
   "window_days": 7,
-  "margin": 0.1,
+  "margin": 0.2,
   "min_points": 200,
-  "val_mean_site_nmae": 0.4487695972437031,
-  "val_mean_site_nmae_no_gate": 0.4496781923969517,
+  "val_mean_site_nmae": 0.10742004527750167,
+  "val_mean_site_nmae_no_gate": 0.10815898075355806,
   "rule": "lowest mean per-site nMAE on validation sites over the val period"
 }

@@ -13,3 +13,5 @@
 **2025-03-22** model only when the 28-day mean is > 0: best iteration 103, nMAE 0.083 vs 0.114 (training sites, 2017 H1).
 
 **2025-03-27** val replay + tuning: model and baseline look the same (~0.45 nMAE) and Shrew is at 0.87 - too bad to be true.
+
+**2025-03-29** found it: candidates were stored with target_hour = 0..23 instead of the absolute hour, so the gate and the tuning matched forecasts with readings from 1 Jan 2016. after the fix: model 0.108, baseline 0.171, gate (W 7, margin 0.2) 0.107 on the validation sites. gate hardly matters there. FROZEN: intervals + gate.
