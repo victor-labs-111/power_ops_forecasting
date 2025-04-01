@@ -15,3 +15,5 @@
 **2025-03-27** val replay + tuning: model and baseline look the same (~0.45 nMAE) and Shrew is at 0.87 - too bad to be true.
 
 **2025-03-29** found it: candidates were stored with target_hour = 0..23 instead of the absolute hour, so the gate and the tuning matched forecasts with readings from 1 Jan 2016. after the fix: model 0.108, baseline 0.171, gate (W 7, margin 0.2) 0.107 on the validation sites. gate hardly matters there. FROZEN: intervals + gate.
+
+**2025-04-01** test replay: 43,792 schedules, 60 failed, 0 missing, 0 duplicate keys. nMAE familiar 0.081, unseen 0.073. model beats the baseline at every site.

@@ -1,0 +1,14 @@
+group,site_id,success,fallback,gated,failed,missing,expected
+familiar,Bobcat,3500,167,0,13,0,3680
+familiar,Bull,3675,5,0,0,0,3680
+familiar,Eagle,3639,41,0,0,0,3680
+familiar,Gator,3393,228,58,1,0,3680
+familiar,Hog,3675,5,0,0,0,3680
+familiar,Moose,1988,30,190,0,0,2208
+familiar,Panther,3674,6,0,0,0,3680
+familiar,Rat,3582,52,0,46,0,3680
+familiar,Robin,3680,0,0,0,0,3680
+familiar,Wolf,3660,0,20,0,0,3680
+unseen,Lamb,2825,292,563,0,0,3680
+unseen,Mouse,645,568,75,0,0,1288
+unseen,Swan,3496,0,0,0,0,3496

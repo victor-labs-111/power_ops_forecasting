@@ -1,0 +1,14 @@
+group,site_id,hours,served_nmae,model_nmae,baseline_nmae,baseline_better
+familiar,Bobcat,82569.0000,0.1323,0.1323,0.1648,False
+familiar,Bull,87260.0000,0.0500,0.0500,0.0725,False
+familiar,Eagle,86012.0000,0.0724,0.0724,0.0991,False
+familiar,Gator,81042.0000,0.1424,0.1421,0.2176,False
+familiar,Hog,86684.0000,0.0982,0.0982,0.1407,False
+familiar,Moose,51799.0000,0.0482,0.0474,0.0571,False
+familiar,Panther,87687.0000,0.0774,0.0774,0.1154,False
+familiar,Rat,84610.0000,0.1631,0.1631,0.2347,False
+familiar,Robin,87616.0000,0.0549,0.0549,0.0796,False
+familiar,Wolf,86932.0000,0.1460,0.1459,0.1962,False
+unseen,Lamb,80818.0000,0.1319,0.1340,0.1716,False
+unseen,Mouse,16982.0000,0.1055,0.1082,0.1582,False
+unseen,Swan,83881.0000,0.0470,0.0470,0.0661,False

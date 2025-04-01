@@ -1,0 +1,219 @@
+{
+  "period": [
+    "2017-06-30",
+    "2017-12-30"
+  ],
+  "issues": 184,
+  "reliability": {
+    "familiar": {
+      "failed": 60,
+      "fallback": 534,
+      "gated": 268,
+      "success": 34466
+    },
+    "unseen": {
+      "failed": 0,
+      "fallback": 860,
+      "gated": 638,
+      "success": 6966
+    }
+  },
+  "schedules_with_24_hours": true,
+  "scored_hours": 1033680,
+  "unscored_hours_no_reading": 15888,
+  "by_group": {
+    "familiar": {
+      "n": 831754.0,
+      "mae_kwh": 14.5283,
+      "signed_error_kwh": -0.2471,
+      "nmae": 0.0813,
+      "coverage": 0.7801,
+      "width_kwh": 55.4442,
+      "width_rel": 0.3101
+    },
+    "unseen": {
+      "n": 201926.0,
+      "mae_kwh": 6.1042,
+      "signed_error_kwh": 0.4224,
+      "nmae": 0.0727,
+      "coverage": 0.8631,
+      "width_kwh": 26.4134,
+      "width_rel": 0.3145
+    }
+  },
+  "by_group_method": {
+    "familiar/fallback": {
+      "n": 9543.0,
+      "mae_kwh": 7.1079,
+      "signed_error_kwh": -3.3628,
+      "nmae": 0.2045,
+      "coverage": 0.937,
+      "width_kwh": 12.6823,
+      "width_rel": 0.3648
+    },
+    "familiar/gated": {
+      "n": 6427.0,
+      "mae_kwh": 37.7758,
+      "signed_error_kwh": -10.6298,
+      "nmae": 0.0729,
+      "coverage": 0.8754,
+      "width_kwh": 189.0578,
+      "width_rel": 0.3646
+    },
+    "familiar/model": {
+      "n": 815784.0,
+      "mae_kwh": 14.432,
+      "signed_error_kwh": -0.1288,
+      "nmae": 0.0812,
+      "coverage": 0.7775,
+      "width_kwh": 54.8918,
+      "width_rel": 0.3087
+    },
+    "unseen/fallback": {
+      "n": 20245.0,
+      "mae_kwh": 0.0,
+      "signed_error_kwh": 0.0,
+      "nmae": NaN,
+      "coverage": 1.0,
+      "width_kwh": 0.0,
+      "width_rel": NaN
+    },
+    "unseen/gated": {
+      "n": 15015.0,
+      "mae_kwh": 1.3275,
+      "signed_error_kwh": 0.0995,
+      "nmae": 0.1045,
+      "coverage": 0.8497,
+      "width_kwh": 5.7456,
+      "width_rel": 0.4525
+    },
+    "unseen/model": {
+      "n": 166666.0,
+      "mae_kwh": 7.2761,
+      "signed_error_kwh": 0.5028,
+      "nmae": 0.0723,
+      "coverage": 0.8477,
+      "width_kwh": 31.4838,
+      "width_rel": 0.3129
+    }
+  },
+  "model_vs_baseline": [
+    {
+      "group": "familiar",
+      "site_id": "Bobcat",
+      "hours": 82569.0,
+      "served_nmae": 0.1323,
+      "model_nmae": 0.1323,
+      "baseline_nmae": 0.1648,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Bull",
+      "hours": 87260.0,
+      "served_nmae": 0.05,
+      "model_nmae": 0.05,
+      "baseline_nmae": 0.0725,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Eagle",
+      "hours": 86012.0,
+      "served_nmae": 0.0724,
+      "model_nmae": 0.0724,
+      "baseline_nmae": 0.0991,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Gator",
+      "hours": 81042.0,
+      "served_nmae": 0.1424,
+      "model_nmae": 0.1421,
+      "baseline_nmae": 0.2176,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Hog",
+      "hours": 86684.0,
+      "served_nmae": 0.0982,
+      "model_nmae": 0.0982,
+      "baseline_nmae": 0.1407,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Moose",
+      "hours": 51799.0,
+      "served_nmae": 0.0482,
+      "model_nmae": 0.0474,
+      "baseline_nmae": 0.0571,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Panther",
+      "hours": 87687.0,
+      "served_nmae": 0.0774,
+      "model_nmae": 0.0774,
+      "baseline_nmae": 0.1154,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Rat",
+      "hours": 84610.0,
+      "served_nmae": 0.1631,
+      "model_nmae": 0.1631,
+      "baseline_nmae": 0.2347,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Robin",
+      "hours": 87616.0,
+      "served_nmae": 0.0549,
+      "model_nmae": 0.0549,
+      "baseline_nmae": 0.0796,
+      "baseline_better": false
+    },
+    {
+      "group": "familiar",
+      "site_id": "Wolf",
+      "hours": 86932.0,
+      "served_nmae": 0.146,
+      "model_nmae": 0.1459,
+      "baseline_nmae": 0.1962,
+      "baseline_better": false
+    },
+    {
+      "group": "unseen",
+      "site_id": "Lamb",
+      "hours": 80818.0,
+      "served_nmae": 0.1319,
+      "model_nmae": 0.134,
+      "baseline_nmae": 0.1716,
+      "baseline_better": false
+    },
+    {
+      "group": "unseen",
+      "site_id": "Mouse",
+      "hours": 16982.0,
+      "served_nmae": 0.1055,
+      "model_nmae": 0.1082,
+      "baseline_nmae": 0.1582,
+      "baseline_better": false
+    },
+    {
+      "group": "unseen",
+      "site_id": "Swan",
+      "hours": 83881.0,
+      "served_nmae": 0.047,
+      "model_nmae": 0.047,
+      "baseline_nmae": 0.0661,
+      "baseline_better": false
+    }
+  ]
+}
