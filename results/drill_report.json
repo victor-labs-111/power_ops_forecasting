@@ -1,0 +1,113 @@
+{
+  "issue_date": "2017-10-10",
+  "live_as_of_hour": 15570,
+  "1_rerun": {
+    "counts": {
+      "success": 231,
+      "fallback": 7,
+      "gated": 0,
+      "failed": 0
+    },
+    "schedule_rows": 5712,
+    "expected_rows": 5712,
+    "duplicate_keys": 0,
+    "identical_rows": true,
+    "digest": "9cdd504a8314678b"
+  },
+  "2_outage_and_restated_rerun": {
+    "site": "Hog",
+    "meters": 20,
+    "missing_hours": [
+      15456,
+      15568
+    ],
+    "restored_at_hour": 15585,
+    "live": {
+      "status": [
+        "fallback"
+      ],
+      "example_reason": "only 33% of the last 7 days arrived",
+      "alerts_for_site": [
+        "meter_feed_missing_today"
+      ],
+      "n_alerts_for_site": 20,
+      "mae_kwh_vs_actual": 316.56126601696013
+    },
+    "restated": {
+      "status": [
+        "success"
+      ],
+      "run_id": "2017-10-10/restated/15585",
+      "mae_kwh_vs_actual": 318.2608622345342
+    },
+    "runs_logged_for_issue": [
+      [
+        "2017-10-10/live/15570",
+        "live",
+        "{\"success\": 211, \"fallback\": 27, \"gated\": 0, \"failed\": 0}"
+      ],
+      [
+        "2017-10-10/restated/15585",
+        "restated",
+        "{\"success\": 231, \"fallback\": 7, \"gated\": 0, \"failed\": 0}"
+      ]
+    ],
+    "rows_after_restated": 480,
+    "duplicate_keys": 0
+  },
+  "3_lost_feed": {
+    "meter": "Panther_assembly_Pamella",
+    "status": "failed",
+    "reason": "no readings in the last 28 days",
+    "schedule_rows": 0
+  },
+  "4_weather_outage": {
+    "site": "Lamb",
+    "status": [
+      "fallback",
+      "success"
+    ],
+    "weather_missing_flag": [
+      1
+    ],
+    "alerts": [
+      {
+        "type": "weather_feed_missing_today",
+        "site": "Lamb"
+      }
+    ]
+  },
+  "5_schema": {
+    "alerts": [
+      {
+        "type": "negative_reading",
+        "meter": "Bull_education_Tracey",
+        "n": 1
+      }
+    ],
+    "status": "success"
+  },
+  "final_digest_matches_first_run": true,
+  "6_clock": {
+    "2017-11-05": {
+      "sites": [
+        "Hog",
+        "Rat",
+        "Swan"
+      ],
+      "schedules": 59,
+      "all_24_distinct_hours": true,
+      "note": "fixed clock: the wall-clock day had 25 hours, the data and the schedule have 24"
+    },
+    "2017-10-29": {
+      "sites": [
+        "Lamb",
+        "Robin",
+        "Wolf"
+      ],
+      "schedules": 60,
+      "all_24_distinct_hours": true,
+      "note": "fixed clock: the wall-clock day had 25 hours, the data and the schedule have 24"
+    }
+  }
+}
