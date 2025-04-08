@@ -5,7 +5,8 @@ failure per meter, add intervals and write the schedule.
 Decision per meter (in this order):
   failed      no reading at all in the last 28 days -> a status row, no
               schedule values
-  fallback    less than half of the last 7 days arrived -> seasonal baseline
+  fallback    less than half of the last 7 days arrived, or the meter read
+              0 kWh for 28 days (no scale for the model) -> seasonal baseline
   gated       the meter's site is gated to the baseline (see gate.py)
   model       pooled LightGBM
 Missing weather never blocks a schedule: the model takes NaN weather
@@ -72,7 +73,9 @@ def run_issue(feeds, booster, store, issue_date, intervals, gate_cfg=None, as_of
         if np.isnan(f["scale"][0, i]):
             method, point, reason = None, None, "no readings in the last 28 days"
         elif not ok_model[i]:
-            method, point, reason = "fallback", base[i], f"only {f['cov7'][0, i]:.0%} of the last 7 days arrived"
+            why = ("28-day mean is 0 kWh" if f["scale"][0, i] == 0
+                   else f"only {f['cov7'][0, i]:.0%} of the last 7 days arrived")
+            method, point, reason = "fallback", base[i], why
         elif gate.get(site_of[i], {}).get("use_baseline"):
             method, point, reason = "gated", base[i], gate[site_of[i]]["reason"]
         else:

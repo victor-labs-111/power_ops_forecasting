@@ -19,3 +19,5 @@
 **2025-04-01** test replay: 43,792 schedules, 60 failed, 0 missing, 0 duplicate keys. nMAE familiar 0.081, unseen 0.073. model beats the baseline at every site.
 
 **2025-04-03** drill: rerun identical; Hog outage -> fallback, restated rerun after backfill -> model; lost meter -> failed; weather outage -> flagged; clock days have 24 h.
+
+**2025-04-08** fallback reasons were wrong: 1,213 of 1,394 fallbacks are meters with a 0 kWh 28-day mean, not missing data. reason fixed. these zero meters are "covered" trivially ([0, 0]) -> report coverage for model schedules separately (unseen 0.848 instead of 0.863).
