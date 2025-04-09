@@ -43,7 +43,7 @@ def gate_decisions(store, cfg, D, meter_ids, site_of, feeds, as_of_hour):
     issues = window_issues(D, cfg["window_days"])
     rows = store.candidates(issues, list(meter_ids))
     if not rows:
-        return {s: {"use_baseline": False, "n": 0, "reason": "no past candidates"} for s in set(site_of)}
+        return {s: {"use_baseline": False, "n": 0, "reason": "no past candidates"} for s in sorted(set(site_of))}
     pos = {m: i for i, m in enumerate(feeds.meters.meter_id)}
     site_by_meter = dict(zip(meter_ids, site_of))
     by_site = {}
@@ -53,7 +53,7 @@ def gate_decisions(store, cfg, D, meter_ids, site_of, feeds, as_of_hour):
         by_site.setdefault(site_by_meter[m], []).append(
             (np.nan if mod is None else mod, np.nan if base is None else base, a))
     out = {}
-    for s in set(site_of):
+    for s in sorted(set(site_of)):        # sorted: run logs must not depend on hash order
         v = np.array(by_site.get(s, [(np.nan, np.nan, np.nan)]), float)
         out[s] = decide(v[:, 0], v[:, 1], v[:, 2], cfg)
     return out
