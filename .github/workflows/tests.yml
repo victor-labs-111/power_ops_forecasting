@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  unit:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.9"
+      - run: pip install -r requirements.txt
+      # unit tests use synthetic feeds and the committed manifests, no BDG2 download needed
+      - run: pytest -q
