@@ -14,7 +14,7 @@ CONFIGS = ROOT / "configs"
 MANIFESTS = ROOT / "manifests"
 
 # clock: BDG2 timestamps are a fixed local clock, 24 hours every day
-# (no DST jumps in the meter files). Day d = hours d*24 .. d*24+23.
+# (no DST jumps in the files, see docs/report.md). Day d = hours d*24 .. d*24+23.
 START = "2016-01-01"
 N_HOURS = 17544
 
