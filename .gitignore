@@ -1,7 +1,9 @@
 __pycache__/
 *.pyc
+.venv/
 .ipynb_checkpoints/
-# BDG2 stays outside the repo (symlink)
+.pytest_cache/
+# data and generated stores stay local (data/bdg2 may be a symlink)
 data/bdg2
 archive
 store
